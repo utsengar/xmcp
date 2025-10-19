@@ -1,0 +1,25 @@
+{
+  "name": "Astro with Adapter",
+  "description": "Integrate xmcp into an Astro application using the adapter",
+  "keywords": [
+    "astro",
+    "adapter"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "xmcp dev & astro dev",
+    "build": "xmcp build && astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/node": "^9.1.3",
+    "astro": "^5.5.5",
+    "xmcp": "workspace:*",
+    "zod": "4.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5"
+  }
+}
+
